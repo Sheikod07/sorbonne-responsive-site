@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <!-- Encodage, titre de l'onglet et configuration du viewport pour le responsive -->
+        <title>Projet-HTML-CSS-BOOTSTRAP</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="utf-8">
+
+        <!-- Importation du CSS de Bootstrap 5.3 et de la feuille de style personnalisée -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="styles/style.css">
+
+    </head>
+
+    <body>
+
+        <!--LOGO ET NAVIGATION-->
+        <header>
+            <nav class="row text-center">
+
+                <!-- Bloc Logo : 12 colonnes sur mobile/tablette, 4 colonnes sur grand écran -->
+                <div class="col-12 col-lg-4" id="logo">
+                    <img src="images/sorbonne.png" alt="logo sorbonne" id="logo-img">
+                </div>
+
+                <!-- Liens de navigation : répartis sur 4 colonnes égales (3/12 sur mobile, 2/12 sur PC) -->
+                <div class="col-3 col-lg-2 bg-body-secondary div-nav border">
+                    <a href="index.html" class="navigation">
+                        Accueil
+                    </a>
+                </div>
+
+                <div class="col-3 col-lg-2 bg-body-secondary div-nav border">
+                    <a href="index.html" class="navigation">
+                        Menu 1
+                    </a>
+                </div>
+
+                <div class="col-3 col-lg-2 bg-body-secondary div-nav border">
+                    <a href="index.html" class="navigation">
+                        Menu 2
+                    </a>
+                </div>
+
+                <div class="col-3 col-lg-2 bg-body-secondary div-nav border">
+                    <a href="index.html" class="navigation">
+                        Contact
+                    </a>
+                </div>
+
+            </nav>
+            
+        </header>
+
+        <!--CONTENU PRINCIPAL-->
+        <main class="bg-primary">
+
+            <!--PHOTO DU SITE-->
+            <img class="w-100 h-100 object-fit-cover p-2 bg-success" src="images/campus.jpg" alt="campus sorbonne" id="photo">
+
+            <!-- Sections à gauche (8 cols) et zone pub à droite (4 cols) sur PC-->
+            <div class="row min-vh-100 p-3 m-0">
+
+                <!-- Colonne principale regroupant les 3 sections en accordéon -->
+                <div class="col-12 col-lg-8 d-flex flex-column gap-3">
+
+                    <!-- Accordéon 1 : Formulaire de contact -->
+                    <div class="accordion" id="accord1">
+
+                        <section class="accordion-item bg-warning p-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#section1" aria-expanded="false" aria-controls="section1">
+                                Contactez-nous
+                                </button>
+                            </h2>
+                            
+                            <div id="section1" class="accordion-collapse collapse" data-bs-parent="#accord1">
+                               
+                                <!-- Formulaire de contact-->
+                                <form class=" accordion-body bg-white p-3">
+
+                                    <h3 class="fw-bold">Contactez-nous</h3>
+
+                                    <p class="small opacity-75">
+                                        Un problème, une question ? N'hésitez pas à utiliser ce formulaire pour prendre contact avec nous !
+                                    </p>
+                                    
+                                     <!-- Champ Nom -->
+                                    <div class="mb-3">
+                                        <label for="nom" class="form-label fw-bold">Votre nom</label>
+                                        <input type="text" id="nom" class="form-control border-0 bg-body-secondary" placeholder="Saisissez votre nom" required>
+                                    </div>
+
+                                    <!-- Champ E-mail -->
+                                    <div class="mb-3">
+                                        <label for="mail" class="form-label fw-bold">Votre e-mail</label>
+                                        <input type="email" id="mail" class="form-control border-0 bg-body-secondary" placeholder="Saisissez votre e-mail" required>
+                                    </div>
+
+                                    <!-- Liste du sujet -->
+                                    <div class="mb-3">
+                                        <label for="sujet" class="form-label fw-bold">Quel est le sujet de votre message ?</label>
+                                        <select id="sujet" class="form-select bg-body-secondary">
+                                            <option value="" selected> Choisissez le sujet de votre message</option>
+                                            <option value="1">Renseignements</option>
+                                            <option value="2">Problème technique</option>
+                                            <option value="3">Autre</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Zone de texte du message -->
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label fw-bold">Votre message</label>
+                                        <textarea class="form-control bg-body-secondary" id="message" rows="5" placeholder="Saisissez votre message" required></textarea>
+                                    </div>
+
+                                     <!-- Bouton de soumission-->
+                                    <div class="d-grid col-6 mx-auto">
+                                        <button class="btn btn-lg border shadow fw-bold" type="submit">Envoyer mon message</button>                            
+                                    </div>
+                
+                                </form>
+                            </div>
+
+                        </section>
+                    </div>
+
+                    <!-- Accordéon 2 -->
+                    <div class="accordion" id="accord2">
+                        <section class="accordion-item bg-warning p-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#section2" aria-expanded="false" aria-controls="section2">
+                                À propos du campus
+                                </button>
+                        </h2>
+
+                        <div id="section2" class="accordion-collapse collapse" data-bs-parent="#accord2">
+                            <div class="accordion-body bg-white p-3">
+                                <h3 class="fw-bold">Faculté des Sciences et de l'Ingénierie</h3>
+                                <p class="mb-2">
+                                    Situé sur le campus Pierre et Marie Curie (Jussieu), le département d'informatique propose des parcours orientés développement web, systèmes et algorithmique.
+                                </p>
+                                <ul class="mb-0">
+                                    <li><strong>Localisation :</strong> 4 Place Jussieu, 75005 Paris</li>
+                                    <li><strong>Accès :</strong> Métro Jussieu (Lignes 7 et 10)</li>
+                                    <li><strong>Horaires :</strong> Lundi au vendredi, 8h00 – 20h00</li>
+                                </ul>
+                            </div>
+                        </div>
+                        </section>
+                    </div>
+
+                    <!-- Accordéon 3 -->
+                    <div class="accordion" id="accord3">
+                        <section class="accordion-item bg-warning p-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#section3" aria-expanded="false" aria-controls="section3">
+                                Questions fréquentes
+                                </button>
+                            </h2>
+
+                        <div id="section3" class="accordion-collapse collapse" data-bs-parent="#accord3">
+                            <div class="accordion-body bg-white p-3">
+                                <h3 class="fw-bold">Questions fréquentes</h3>
+                                <p class="mb-1 fw-bold">Comment contacter l'équipe pédagogique ?</p>
+                                <p class="small opacity-75 mb-3">
+                                    Utilisez directement le formulaire de la section « Contactez-nous » ci-dessus en sélectionnant le sujet adapté.
+                                </p>
+                                <p class="mb-1 fw-bold">Quel est le délai de réponse moyen ?</p>
+                                <p class="small opacity-75 mb-0">
+                                    Les demandes sont généralement traitées sous 48 heures ouvrées.
+                                </p>
+                            </div>
+                        </div>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- Colonne latérale (Publicité) : sous les sections sur mobile, à droite sur PC -->
+                <div class="col-12 col-lg-4 mt-3 mt-lg-0">
+
+                    <aside class="p-3 h-100" style="background-color: pink;">
+                        <img class="w-100 h-100 object-fit-cover" src="images/pub.webp" alt="publicite">
+                    </aside>
+                </div>
+            </div>
+        </main>
+        <!--PIED DE PAGE-->
+        <footer class="bg-secondary text-center py-2 py-lg-3 border border-black">
+            <p>Sorbonne © 2026 - Cedric Chen - cedchen2007@gmail.com</p>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    </body>
+
+</html>
